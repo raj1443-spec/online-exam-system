@@ -1,0 +1,34 @@
+Online Exam System
+
+About the Project
+
+Online Exam System is a Java-based application designed to manage online examinations. It provides a graphical interface for students and examiners.
+
+Technologies Used
+
+- Java
+- Java Swing
+- Java AWT
+
+Main Components
+
+- Student Dashboard
+- Examiner Dashboard
+- Student Login
+- Examiner Login
+- Exam Management
+- Descriptive Questions
+- Evaluation System
+
+Project Structure
+
+The project contains Java source files (".java") and compiled Java class files (".class").
+
+Purpose
+
+The main purpose of this project is to provide a simple application for conducting and managing examinations digitally.
+
+Contributors
+
+- Original project developer
+- Sanket (Documentation contribution)
