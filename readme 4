@@ -1,0 +1,49 @@
+# Online Exam System
+
+## Project Description
+The Online Exam System is a Java-based application developed to conduct examinations digitally. It allows students to register, log in, attend examinations and view their results.
+
+## Features
+- Student Registration
+- Student Login
+- Examiner Login
+- Multiple Choice Questions (MCQ)
+- Descriptive Questions
+- Examination Timer
+- Automatic Evaluation
+- Result Management
+
+## Technologies Used
+- Java
+- Java Swing
+- Java AWT
+- Object-Oriented Programming
+
+## Java Concepts Used
+- Classes and Objects
+- Inheritance
+- Encapsulation
+- Polymorphism
+- Abstraction
+- Exception Handling
+- Event Handling
+- Arrays and ArrayList
+
+## Project Structure
+- Main.java
+- LoginFrame.java
+- RegisterFrame.java
+- ExamFrame.java
+- MCQQuestion.java
+- DescriptiveQuestion.java
+- Evaluation.java
+- Result.java
+
+## How to Run
+1. Clone the repository.
+2. Open the project in a Java-supported IDE.
+3. Compile the Java source files.
+4. Run Main.java.
+
+## Developed Using
+Java Programming Language
